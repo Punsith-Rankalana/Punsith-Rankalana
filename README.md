@@ -38,9 +38,4 @@
 | **Testing and CI/CD** | Wrote xUnit tests and contributed to API testing, performance testing, and CI/CD. | [Harbor](https://github.com/shanelperera-exe/harbor) | C#, xUnit, GitHub Actions |
 | **Distributed systems** | Implemented the fault-tolerance component for a team messaging system, including failover node selection, node recovery, and message synchronization for recovered nodes. Added REST endpoints to simulate node failures and inspect cluster status. | [Distributed Messaging System](https://github.com/wishmitha2003/DS) · [My commits](https://github.com/wishmitha2003/DS/commits?author=Punsith-Rankalana) | Java, Spring Boot |
 
-## 📁 More Repositories
-
-- [**Harbor Sandbox**](https://github.com/Punsith-Rankalana/harbor-sandbox) · Sandbox for the Harbor deployment and environment management platform.
-- [**University Helpdesk Agent**](https://github.com/Punsith-Rankalana/bwai-adk-basic-demo) · Fork of a workshop demo using Python, Google ADK, and Gemini.
-
 [Browse my public repositories](https://github.com/Punsith-Rankalana?tab=repositories)
