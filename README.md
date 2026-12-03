@@ -32,7 +32,7 @@
 | Area | What I built or contributed | Project | Technologies |
 | --- | --- | --- | --- |
 | **AI and semantic search** | Integrated Gemini embeddings for semantic job search and built a chatbot backend that recommends roles and explains skill gaps. | [ProLoop](https://github.com/Punsith-Rankalana/ProLoop) | Java, Spring Boot, Gemini API |
-| **Full-stack development** | Built job listings, candidate matching, application tracking, and interview scheduling for recruiters and seekers. | [ProLoop](https://github.com/Punsith-Rankalana/ProLoop) | React, Vite, Spring Boot, MongoDB |
+| **Full-stack development** | Built job listings, candidate matching, application tracking, and interview scheduling for recruiters and seekers. | [ProLoop](https://github.com/Punsith-Rankalana/ProLoop),  [CinemaBook](https://github.com/Punsith-Rankalana/CinemaBook-P) | React, Vite, Spring Boot, MongoDB |
 | **Authentication and access control** | Implemented JWT authentication, role-based access, and private CV downloads. Contributed to the Harbor authentication service. | [ProLoop](https://github.com/Punsith-Rankalana/ProLoop), [Harbor](https://github.com/shanelperera-exe/harbor) | Spring Security, JWT, ASP.NET Core |
 | **Media processing** | Built ticket-based video access and FFmpeg clip processing for a cinema streaming and social platform. | [CinemaBook](https://github.com/Punsith-Rankalana/CinemaBook-P) | Java, Spring Boot, React, FFmpeg |
 | **Testing and CI/CD** | Wrote xUnit tests and contributed to API testing, performance testing, and CI/CD. | [Harbor](https://github.com/shanelperera-exe/harbor) | C#, xUnit, GitHub Actions |
