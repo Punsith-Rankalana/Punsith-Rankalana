@@ -16,18 +16,36 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-166534?style=flat-square&logo=springboot&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-164E63?style=flat-square&logo=react&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-166534?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1D4ED8?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1D4ED8?style=flat-square&logo=githubactions&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-4338CA?style=flat-square&logo=googlegemini&logoColor=white)
+
+![Java 17 & 21](https://img.shields.io/badge/Java_17_%26_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-166534?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-166534?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-475569?style=for-the-badge)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![YARP](https://img.shields.io/badge/YARP-512BD4?style=for-the-badge)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4338CA?style=for-the-badge&logo=googlegemini&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-146C2E?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-166534?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-B91C1C?style=for-the-badge&logo=redis&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-B91C1C?style=for-the-badge&logo=flyway&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-252525?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-1D4ED8?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1D4ED8?style=for-the-badge&logo=githubactions&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0369A1?style=for-the-badge)
+![xUnit](https://img.shields.io/badge/xUnit-475569?style=for-the-badge)
+![Moq](https://img.shields.io/badge/Moq-475569?style=for-the-badge)
+![JMeter](https://img.shields.io/badge/JMeter-9D174D?style=for-the-badge&logo=apachejmeter&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-166534?style=for-the-badge&logo=selenium&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-1D4ED8?style=for-the-badge&logo=jira&logoColor=white)
 
 </div>
 
