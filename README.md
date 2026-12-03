@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Punsith Rankalana 👋</h1>
 
 <p align="center">
-  <img alt="Backend engineering, full-stack development, and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=0E7490&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Backend+Engineering;Full-Stack+Development;DevOps+%26+AI+Integration">
+  <img alt="Backend engineering, full-stack development, and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Backend+Engineering;Full-Stack+Development;DevOps+%26+AI+Integration">
 </p>
 
 ## 👨‍💻 Quick Summary
