@@ -15,6 +15,8 @@
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-166534?style=flat-square&logo=springboot&logoColor=white)
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
@@ -26,6 +28,8 @@
 ![Docker](https://img.shields.io/badge/Docker-1D4ED8?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1D4ED8?style=flat-square&logo=githubactions&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-4338CA?style=flat-square&logo=googlegemini&logoColor=white)
+
+</div>
 
 ## 🚀 Areas I've Worked On
 
