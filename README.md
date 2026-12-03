@@ -17,7 +17,7 @@
 
 <div align="center">
 
-![Java 17 & 21](https://img.shields.io/badge/Java_17_%26_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java_17_%26_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
@@ -28,21 +28,16 @@
 ![Spring Security](https://img.shields.io/badge/Spring_Security-166534?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-475569?style=for-the-badge)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![YARP](https://img.shields.io/badge/YARP-512BD4?style=for-the-badge)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-4338CA?style=for-the-badge&logo=googlegemini&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-146C2E?style=for-the-badge&logo=ffmpeg&logoColor=white)
-
 ![MongoDB](https://img.shields.io/badge/MongoDB-166534?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-B91C1C?style=for-the-badge&logo=redis&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-B91C1C?style=for-the-badge&logo=flyway&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-252525?style=for-the-badge&logo=apachekafka&logoColor=white)
-
 ![Docker](https://img.shields.io/badge/Docker-1D4ED8?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1D4ED8?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0369A1?style=for-the-badge)
 ![xUnit](https://img.shields.io/badge/xUnit-475569?style=for-the-badge)
-![Moq](https://img.shields.io/badge/Moq-475569?style=for-the-badge)
 ![JMeter](https://img.shields.io/badge/JMeter-9D174D?style=for-the-badge&logo=apachejmeter&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-166534?style=for-the-badge&logo=selenium&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-1D4ED8?style=for-the-badge&logo=jira&logoColor=white)
